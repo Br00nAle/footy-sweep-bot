@@ -1,0 +1,5 @@
+/data/
+/.cgr-dir-mtimes.json
+/.cgr-hash-cache.json
+/.cgr-parser-fingerprint
+__pycache__/
